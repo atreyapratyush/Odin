@@ -7,7 +7,7 @@ Here, `<p>` and `</p>` are the opening and closing tags respectively adn the con
 
 Elements such as `<img>` and `<br>` are **void elements** since they don't have closing tags.
 ### HTML Boilerplate
-`<!DOCTYPE>` is i8sed to tell the browser the version of HTML we're using
+`<!DOCTYPE>` is used to tell the browser the version of HTML we're using
 ``` HTML
 <!DOCTYPE html>
 <html lang="en">
